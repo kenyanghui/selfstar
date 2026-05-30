@@ -10,7 +10,7 @@ export default function AboutPage() {
             关于 <span className="text-gradient">自学星球</span>
           </h1>
           <p className="text-lg sm:text-xl text-galaxy-offwhite/60 max-w-2xl mx-auto leading-relaxed">
-            从一个初中生的真实成长故事开始，一个关于自主学习力品牌的诞生。
+            从一个触动人心的真实故事开始，一群孩子重新找回学习的自信与快乐。
           </p>
         </div>
       </section>
@@ -22,94 +22,137 @@ export default function AboutPage() {
             <h2 className="text-2xl sm:text-3xl font-bold text-star-gold mb-6">品牌故事</h2>
             <div className="space-y-4 text-galaxy-offwhite/70 leading-relaxed">
               <p>
-                <strong className="text-galaxy-white">2024年9月</strong>，一个叫甄锦弘的初一男孩走进了我们的视野。
-                和很多中学生一样，他面临着学习上的困惑——补了很多课，刷了很多题，
-                但成绩提升并不明显。他开始怀疑：是不是自己不够聪明？
+                <strong className="text-galaxy-white">小宇</strong>，初二，每天刷题到深夜十一点。
+                他是班里最"努力"的人——试卷堆满桌角，错题本写了三本。
+                可成绩单下来那一刻，他把自己关在房间里哭了。
+                "为什么我这么努力，还是考不过那些看起来不怎么学的同学？"
+                那天晚上，妈妈听到他在被窝里小声说："我是不是根本不是读书的料……"
               </p>
               <p>
-                在11+次的教练课程中，我们发现了一个关键问题：<strong className="text-galaxy-white">
-                不是孩子不够努力，而是缺少有效的学习策略。</strong>
-                他被淹没在"被动学习"的汪洋中——补习班填鸭、题海战术、
-                低效的重复劳动。
+                <strong className="text-galaxy-white">小琳</strong>，初一，上课永远坐在角落。
+                她有太多问题想问，但每次举手都像有一只手掐住喉咙——
+                怕被老师批评"这么简单都不会"，怕同学笑她"这么笨还问"。
+                于是她选择沉默。问题越积越多，不会的越来越多，
+                到后来她连翻开课本都觉得害怕。
               </p>
               <p>
-                基于叶修《学习的逻辑》方法论，我们帮他建立了"以我为中心"的学习观。
-                从高强度用脑到学习自主权，从策略规划到精力管理——他的学习方式发生了
-                根本性的改变。
+                <strong className="text-galaxy-white">阿杰</strong>，初三，聪明但坐不住。
+                老师说他"脑子好使但不用功"，爸妈说他"静不下心"。
+                他自己知道不是不想学——是觉得学习太无聊了。
+                同样的题做了一遍又一遍，老师讲得他想睡觉。
+                "学习就是背了考、考了忘，有什么意思？"他开始逃课、打游戏、
+                和学习渐行渐远。
               </p>
               <p>
-                这个改变启发了一个想法：<strong className="text-star-gold">能不能把这种方法论带给更多的中学生？</strong>
+                三个不同的孩子，三种不同的困境。但背后有一个<strong className="text-galaxy-white">相同的真相</strong>：
+              </p>
+              <p className="text-center text-lg">
+                <strong className="text-star-gold">不是他们不够努力，不是他们不够聪明——</strong>
+                <br />
+                <strong className="text-star-gold">是没有人教过他们"怎么学"。</strong>
+              </p>
+              <p>
+                我们用了两年时间，和几十个像小宇、小琳、阿杰这样的孩子在一起，
+                做教练、做辅导、做实验。我们发现了一个让人既心酸又充满希望的事实：
+                <strong className="text-galaxy-white">学习方法是可以教的，学习能力是可以练的。</strong>
+                当一个孩子掌握了"高强度用脑"的方法，
+                当他学会"以我为中心"去掌控自己的学习，
+                当他发现原来自己不是笨、只是方法不对——
+                那个瞬间，眼里的光，是藏不住的。
+              </p>
+              <p>
+                小宇后来学会了一个叫"费曼学习法"的东西——
+                把学过的内容讲给别人听，讲不通的地方就是没真懂。
+                他不再盲目刷题，而是每次只攻一个漏洞。三个月后，
+                他数学从及格边缘考到了85分。他说了一句话让我们记了很久：
+                <strong className="text-energy-cyan">"原来不是我笨，是我以前的方法错了。"</strong>
+              </p>
+              <p>
+                小琳第一次敢问问题，是在AI教练上。
+                她发现屏幕那头从来不会不耐烦，不会说"这题不是讲过吗"。
+                她问了一个又一个，从小心翼翼到停不下来。
+                慢慢地，她在课堂上也开始举手了。
+                期末她写了一句话给我们：<strong className="text-energy-cyan">"我好像没那么害怕学习了。"</strong>
+              </p>
+              <p>
+                阿杰在卡牌里翻到了一张"番茄工作法"——
+                学25分钟，休息5分钟。他试了一下，发现自己居然能坐住了。
+                后来他又翻到了"间隔重复"，发现原来不用一次背完，
+                分几次背记得更牢。"学习原来是有套路的。"他说这话的时候，
+                眼睛里有一种我们很久没见过的光。
+              </p>
+              <p className="text-galaxy-offwhite/80 bg-star-gold/5 rounded-xl p-4 border border-star-gold/20">
+                这些变化启发了一个想法：<strong className="text-star-gold">能不能把这些方法，带给更多像他们一样的孩子？</strong>
               </p>
               <p className="text-galaxy-offwhite/80 bg-star-gold/5 rounded-xl p-4 border border-star-gold/20">
                 于是，<strong className="text-star-gold">自学星球</strong>诞生了。
-                一个基于"AI 学习力引擎"——融合自适应诊断、策略推荐和 AI 陪伴的
-                中学生学习力提升系统。使命是让每个学生都成为学习的主人。
+                一个用AI帮中学生找到学习方法、建立学习自信的成长平台。
+                我们的使命很简单——<strong className="text-star-gold">让每一个孩子，都成为学习的主人。</strong>
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* AI Learning Engine Section */}
+      {/* How it works */}
       <section className="relative z-10 py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-bold text-galaxy-white mb-4 text-center">
-            AI 学习力引擎
+            三步搞定你的学习
           </h2>
           <p className="text-galaxy-offwhite/60 text-center max-w-xl mx-auto mb-10">
-            自适应诊断（A）+ 策略推荐（I）+ AI 陪伴（AI Companion），
-            形成"诊断 → 推荐 → 陪伴 → 追踪"的完整闭环
+            不用报班、不用刷题。跟着这三步，把你的学习方法升级一下。
           </p>
 
           <div className="space-y-6">
             <div className="card-gradient rounded-2xl p-6 sm:p-8 gold-border">
               <div className="flex items-center gap-4 mb-4">
                 <div className="w-12 h-12 rounded-xl bg-star-gold/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-star-gold text-xl font-black">A</span>
+                  <span className="text-star-gold text-xl font-black">1</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-star-gold">自适应诊断系统</h3>
-                  <p className="text-galaxy-offwhite/50 text-sm">Adaptive Assessment</p>
+                  <h3 className="text-xl font-bold text-star-gold">测一测，找到你的短板</h3>
+                  <p className="text-galaxy-offwhite/50 text-sm">花10分钟，摸清自己的学习状态</p>
                 </div>
               </div>
               <p className="text-galaxy-offwhite/60 text-sm leading-relaxed">
-                从时间自主、听课自主、作业自主、策略意识、精力管理和情绪状态 6 个维度，
-                采用自适应出题技术动态评估学习状态。答得好则提升难度确认掌握深度，
-                答不好则降低难度精准定位薄弱环节。输出个性化能力雷达图与改进建议。
+                从时间管理、听课方法、作业策略、方法意识、精力状态和情绪状态6个维度，
+                做一套自适应测评。系统会根据你的回答动态调整题目，精准定位你的薄弱环节。
+                做完就能拿到一份专属的"学习诊断报告"和雷达图。
               </p>
             </div>
 
             <div className="card-gradient rounded-2xl p-6 sm:p-8 gold-border">
               <div className="flex items-center gap-4 mb-4">
                 <div className="w-12 h-12 rounded-xl bg-energy-cyan/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-energy-cyan text-xl font-black">I</span>
+                  <span className="text-energy-cyan text-xl font-black">2</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-energy-cyan">策略推荐系统</h3>
-                  <p className="text-galaxy-offwhite/50 text-sm">Intelligence Recommendation</p>
+                  <h3 className="text-xl font-bold text-energy-cyan">翻一翻，找到适合你的方法</h3>
+                  <p className="text-galaxy-offwhite/50 text-sm">54张学霸都在用的方法卡牌</p>
                 </div>
               </div>
               <p className="text-galaxy-offwhite/60 text-sm leading-relaxed">
-                54 张策略卡牌构成认知编码库，覆盖 13 个系列。每张卡牌统一格式：
-                认知模型 + 核心理念 + 策略说明 + 行动建议。系统根据诊断结果自动匹配
-                最合适的策略卡牌包，实现"千人千面"的个性化推荐。
+                54张策略卡牌，覆盖13大系列。每张卡牌讲清楚一个方法：它是什么、什么时候用、怎么用。
+                系统会根据你的测评结果，自动推荐你最需要的卡牌——缺时间管理就推荐时间管理，
+                缺方法就推荐方法，对症下药。
               </p>
             </div>
 
             <div className="card-gradient rounded-2xl p-6 sm:p-8 gold-border">
               <div className="flex items-center gap-4 mb-4">
                 <div className="w-12 h-12 rounded-xl bg-nebula-purple/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-nebula-purple-light text-xl font-black">AI</span>
+                  <span className="text-nebula-purple-light text-xl font-black">3</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-nebula-purple-light">AI 学习陪伴</h3>
-                  <p className="text-galaxy-offwhite/50 text-sm">AI Companion</p>
+                  <h3 className="text-xl font-bold text-nebula-purple-light">问一问，AI教练随时在线</h3>
+                  <p className="text-galaxy-offwhite/50 text-sm">24小时不打烊的学习助手</p>
                 </div>
               </div>
               <p className="text-galaxy-offwhite/60 text-sm leading-relaxed">
-                学习力教练、课程顾问、学科老师三位 AI 角色，具备策略记忆功能。
-                AI 记住你的诊断结果和推荐历史，下次对话时跟进："上次推荐的番茄工作法，
-                你试过了吗？"提供持续、有记忆、个性化的学习陪伴。
+                学习力教练、课程顾问、各科老师三位一体的AI教练。它会记住你的测评结果和推荐记录，
+                下次对话时会跟进："上次推荐的番茄工作法，你试过了吗？"
+                不问白不问，问得越多它越了解你。
               </p>
             </div>
           </div>
@@ -196,54 +239,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Theory Foundations */}
-      <section className="relative z-10 py-16 bg-gradient-to-b from-transparent via-nebula-purple/5 to-transparent">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-galaxy-white mb-4 text-center">
-            理论基础
-          </h2>
-          <p className="text-galaxy-offwhite/60 text-center max-w-xl mx-auto mb-10">
-            AI 学习力引擎建立在四大教育心理学理论之上
-          </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {[
-              {
-                theory: '自我决定理论',
-                scholar: 'Deci & Ryan',
-                connect: '三大自主权 + AI 无评判陪伴 = 激发内在动机',
-                color: '#FFD700',
-              },
-              {
-                theory: '元认知理论',
-                scholar: 'Flavell',
-                connect: '策略意识维度 + 卡牌认知编码 = 学会如何学习',
-                color: '#00D2FF',
-              },
-              {
-                theory: '自我调节学习',
-                scholar: 'Zimmerman',
-                connect: '诊断→推荐→陪伴 = 预虑→执行→反思',
-                color: '#7B2D8B',
-              },
-              {
-                theory: '认知负荷理论',
-                scholar: 'Sweller',
-                connect: '卡牌单页单概念 + 高强度用脑 = 优化认知分配',
-                color: '#FF6B6B',
-              },
-            ].map((item, idx) => (
-              <div
-                key={idx}
-                className="card-gradient rounded-xl p-5 gold-border hover:-translate-y-1 transition-all"
-              >
-                <h3 className="font-bold text-lg mb-1" style={{ color: item.color }}>{item.theory}</h3>
-                <p className="text-galaxy-offwhite/40 text-xs mb-3">{item.scholar}</p>
-                <p className="text-galaxy-offwhite/60 text-sm">{item.connect}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Brand evolution */}
       <section className="relative z-10 py-16">
@@ -291,13 +286,13 @@ export default function AboutPage() {
               href="/assessment"
               className="px-6 py-3 rounded-xl bg-gradient-to-r from-star-gold to-star-gold-light text-star-blue font-bold transition-all hover:scale-105"
             >
-              开始AI学习力测评
+              测测你的学习段位
             </Link>
             <Link
               href="/cards"
               className="px-6 py-3 rounded-xl border border-star-gold/30 text-star-gold hover:bg-star-gold/10 transition-all"
             >
-              浏览学习策略卡牌
+              翻翻学习秘籍
             </Link>
           </div>
         </div>

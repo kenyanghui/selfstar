@@ -14,8 +14,8 @@ export default function Footer() {
               <span className="text-lg font-bold text-galaxy-white">自学星球</span>
             </div>
             <p className="text-galaxy-offwhite/60 text-sm leading-relaxed max-w-md">
-              自学星球是一个面向中学生的 AI 学习力提升系统。通过 AI 学习力引擎
-              （自适应诊断 + 策略推荐 + AI 陪伴），帮助中学生建立自主学习能力。
+              自学星球是一个面向中学生的 AI 学习力提升平台。
+              测短板 → 翻秘籍 → 问AI教练，三步让你的学习方法升级。
             </p>
             <p className="text-galaxy-offwhite/40 text-xs mt-2">自学星球 &copy; {new Date().getFullYear()}</p>
           </div>

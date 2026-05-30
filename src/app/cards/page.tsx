@@ -8,11 +8,10 @@ export default function CardsPage() {
           {/* Header */}
           <div className="text-center mb-8">
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-galaxy-white mb-4">
-              I — 策略<span className="text-gradient">认知编码库</span>
+              学霸都在用的 <span className="text-gradient">学习方法</span>
             </h1>
             <p className="text-galaxy-offwhite/60 max-w-2xl mx-auto">
-              AI 学习力引擎第二环：54 张策略卡牌构成认知编码体系，
-              每张卡牌 = 认知模型 + 核心理念 + 策略说明 + 行动建议。
+              54张卡牌，每张都是一个亲测有效的学习方法。翻一翻，总有一张能帮到你。
             </p>
           </div>
 
@@ -21,7 +20,7 @@ export default function CardsPage() {
             {[
               { label: '卡牌总数', value: '54', color: '#FFD700' },
               { label: '系列', value: '13', color: '#00D2FF' },
-              { label: '认知模型', value: '54', color: '#7B2D8B' },
+              { label: '方法', value: '54', color: '#7B2D8B' },
               { label: '理论支撑', value: '4', color: '#FF6B6B' },
             ].map((stat, idx) => (
               <div

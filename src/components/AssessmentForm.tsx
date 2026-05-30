@@ -52,11 +52,11 @@ export default function AssessmentForm() {
           </svg>
         </div>
         <h2 className="text-2xl sm:text-3xl font-bold text-galaxy-white mb-4">
-          自适应学习力诊断
+          你的学习段位是？
         </h2>
         <p className="text-galaxy-offwhite/60 mb-8 max-w-md mx-auto leading-relaxed">
-          AI 学习力引擎第一环。通过 {totalQuestions} 道自适应题目，
-          从 6 个维度评估你的学习状态，输出能力雷达图与个性化改进方案。
+          做 {totalQuestions} 道题，从 6 个维度找出你的学习短板。
+          不用20分钟，拿到专属诊断报告和雷达图。
         </p>
 
         {/* Dimension preview */}
